@@ -143,8 +143,8 @@ inline const ModeSpec kModes[kNumModes] =
     { "CLUB",      "cuts through music", 140.0f, -4.0f, 300.0f, -32.0f, 6.0f, 0.0f, 150.0f, 5.0f, 3000.0f, 2.0f, 0.90f, 0.30f, 3.0f, 0.5f, 12.0f },
     { "DEEP",      "warm & low",          60.0f, -2.5f, 420.0f, -26.0f, 3.5f, 4.5f, 110.0f, 1.5f, 4000.0f, -1.0f, 0.60f, 0.25f, 3.0f, 0.5f, 12.0f },
     // 4-5 (0.16): soft, clean modes for the LOWERED presets (client: organic, no overload / hum)
-    { "HOST LOW",  "soft radio host",     85.0f, -3.0f, 340.0f, -26.0f, 3.0f, 2.0f, 130.0f, 2.5f, 3600.0f, 1.2f, 0.70f, 0.08f, 8.0f, 0.4f, 8.0f },
-    { "DEEP SOFT", "soft & warm",         85.0f, -3.5f, 380.0f, -24.0f, 2.5f, 1.5f, 120.0f, 2.0f, 4000.0f, -0.3f, 0.60f, 0.06f, 8.0f, 0.4f, 8.0f },
+    { "HOST LOW",  "soft radio host",     85.0f, -3.0f, 340.0f, -26.0f, 3.0f, 3.5f, 155.0f, 2.9f, 3600.0f, 2.3f, 0.70f, 0.16f, 8.0f, 0.4f, 8.0f },
+    { "DEEP SOFT", "soft & warm",         85.0f, -3.5f, 380.0f, -24.0f, 2.5f, 3.5f, 150.0f, 2.6f, 4000.0f, 1.5f, 0.60f, 0.14f, 8.0f, 0.4f, 8.0f },
 };
 
 struct SfxSpec { const char* name; const char* hint; };

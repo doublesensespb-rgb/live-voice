@@ -1,6 +1,6 @@
 # LIVE VOICE (repo: live-voice) — guide for AI agents and developers
 
-Read this whole file before changing anything. Current version: **0.16** (`set(LIVEVOICE_LABEL "0.16")` + `project(... VERSION 0.1.6)` in CMakeLists.txt).
+Read this whole file before changing anything. Current version: **0.17** (`set(LIVEVOICE_LABEL "0.17")` + `project(... VERSION 0.1.7)` in CMakeLists.txt).
 
 ## 1. Product
 
@@ -99,6 +99,8 @@ agcMaxDb per mode; CLIP +8 dB again, only on those presets) - measured identical
 BRUTAL 10/15/30 %; presence +0.4 dB per semitone down (clarity band now equal to the good presets instead of -3..-4 dB).
 THD of the lowered presets 3-10 % -> 0.1-0.9 %. CLEAN has WIDE 15 %. Knob stays -6..+6.
 DO NOT change modes 0-3 or the CLEAN/RADIO/CLUB MC/HYPE MC tiles without the owner asking.
+
+v0.17: Retuned body, presence, air and warmth in HOST LOW and DEEP SOFT.
 
 ## 6. How it was made
 Built by the owner talking to Claude (Anthropic) in a claude.ai session; the owner described, Claude wrote the code,
